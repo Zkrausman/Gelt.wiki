@@ -1,6 +1,6 @@
-Welcome to the Gelt wiki!
-
 # Gelt
+
+![Gelt mark](https://raw.githubusercontent.com/Zkrausman/Gelt/master/docs/assets/gelt-mark.png)
 
 Gelt is a local-first Go project for supplied-data analysis, options pricing,
 descriptive risk reports, deterministic backtests, and explicitly scoped paper
@@ -25,3 +25,4 @@ Real-money/live endpoints are locked; paper workflows are Alpaca-only.
 - [Architecture](Architecture) — report flow and paper-only boundary.
 - [Usage](Usage) — M29/M30/M31/M32 command and report behavior.
 - [Testing](Testing) — Linux Go and Node 22 verification.
+- [Contributing](Contributing) — scope, safety, verification, and pull requests.
